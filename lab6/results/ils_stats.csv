@@ -1,0 +1,5 @@
+instance,method,perturbation,budget_ms,ls_runs_min,ls_runs_max,ls_runs_avg
+TSPA,msls,-,939.1,400,400,400
+TSPA,ils,db_exch_5,939.1,3781,4043,3936.7
+TSPB,msls,-,900.2,400,400,400
+TSPB,ils,db_exch_5,900.2,3729,3998,3877.2
